@@ -7,12 +7,12 @@ Github源码： [前端](https://github.com/coderplanets/coderplanets_web)， [�
 
 ... 此处应有图
 
-### coderplanets 是什么?
+## coderplanets 是什么?
 
 coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源于 [feedly](https://feedly.com)、[reddit](https://www.reddit.com) 、[frame.io](https://frame.io/) 等优秀网站以及最主要的: **程序员每天都在使用的文本编辑器**。 简单的讲，她是一个由各种按照编程语言、框架、开发工具、兴趣爱好等**独立的平等且个性化的**子社区组成的社区平台。
 
 
-### 为什么要做这样的社区？
+## 为什么要做这样的社区？
 
 长话短说，源于我之前在学习一些小众语言时，很难在网上找到像样的可以交流的地方, 本就不多的资料分散在各处，有价值的内容甚至多集中于知乎或简书这样的通用写作平台上，看起来很不方便，以 Elixir 为例, 在[知乎上搜索 Elixir](https://www.zhihu.com/search?type=content&q=elixir), 得到的 Elixir 护肤品问答结果甚至要多于 Elixir 语言本身；比如简书类的平台总喜欢在内容页下大面积"智能推荐"一些[莫名其妙的内容](https://www.jianshu.com/p/bbba1cae9001)等等， 令人十分尴尬; 再比如这类平台都几乎只有”帖子”这一种展现形式等等。(类似平台的类似问题至少还能写两页纸，这里不多展开)。
 
@@ -22,26 +22,26 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 
 另外，就线上垂直社区而言，IT 从业者可能是最“挑剔”的群体了，如果能服务好这个群体，以后再建立其他垂直社区时就会相对容易一些了（详见下文）。
 
-### CPS 有哪些特点?
+## CPS 有哪些特点?
 
-#### 符合直觉的体验
+### 符合直觉的 UI/UX
 
 基于前后端分离的架构，没有无处不在的重刷页面和不必要的跳转，在保留了SEO能力的前提下，尽可能多的吸取了其他单页应用的众多优点。
 
-#### Hackable 
+### Hackable 
 
 大到主题、布局，小到订阅社区排序和帖子列表是否显示分割线, CPS 提供了丰富的自定义选项。
 
-#### 更加现代
+### 更加现代
 
-由于没有历史包袱，CPS 不论[前端](https://github.com/coderplanets/coderplanets_web/blob/dev/docs/architecture/intro.zh-CN.md)、[后端](https://github.com/coderplanets/coderplanets_server/blob/dev/docs/architecture/intro.zh-CN.md)还是基础设施，都大胆采用了新的技术架构(乃至新的语言), 
+由于没有历史包袱，CPS 不论[前端](https://github.com/coderplanets/coderplanets_web/blob/dev/docs/architecture/intro.zh-CN.md)、[后端](https://github.com/coderplanets/coderplanets_server/blob/dev/docs/architecture/intro.zh-CN.md)还是一些[基础设施](https://github.com/coderplanets/coderplanets_web/blob/dev/docs/js/graphql.zh-CN.md)，都大胆采用了新的技术架构(乃至新的语言), 
 
-#### 多种内容展现形式
+### 多种内容展现形式
 
 除了传统的帖子以外，还有开源项目、视频、招聘，用户地图、cheatsheet、同城等等多种多样的内容展现形式。
 
 
-### 使用了哪些技术栈？
+## 使用了哪些技术栈？
 
 #### 前端部分([详细](https://github.com/coderplanets/coderplanets_web/blob/dev/package.json))：
 
@@ -93,7 +93,7 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 
 这里限于篇幅不再展开，我会在知乎的专栏上详细记录技术，设计等的各种细节，欢迎关注。
 
-## 项目中的一些彩蛋
+## 一些花絮/彩蛋
 
 - 网络/事件模块被命名为 sr71, 名字源于美军的 sr71 黑鸟侦察机
 - 多功能搜索框被命名为 Doraemon, 名字源于英译的哆啦A梦(机器猫)
@@ -106,9 +106,11 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 - 空内容页面会显示”星球老司机”的提示图，该老司机每次的行进方向是随机的
 - 打赏界面被模拟成吃 taco 的场景，原因是我喜欢吃 taco
 - 左侧边栏顶端会根据节日或重大事件显示不同的 logo
+- 回复企邮 hello@group.coderplanets.com 的“员工”叫frank, 是的，就是操蛋的 Frank Gallagher
 - 页面侧边栏和底部是赞助商的鸣谢/推广, 如果贵公司有这方面的需要，注明来自 ruby-china 会有折扣优惠 :)
+- 还有很多(或者说未来还会添加很多)等你来发现 :)
 
-### 期待你的参与和支持
+## 期待你的参与和支持
 
 ![image](https://user-images.githubusercontent.com/6184465/51666005-02276f00-1ff8-11e9-92b5-4626cf6f1463.png)
 
@@ -120,14 +122,14 @@ CPS 从 0 到 1 的这段时间一直处于图示的 "one man army" 的状态，
 
 | domain        | content  | prototype |
 | ------------- |-------------| --------------|
-| top12s.com    |  足球领域的垂直论坛 | 以俱乐部, 国家队等子社区组成 |
-| motojie.com (摩界)     |  摩托/摩旅领域的垂直论坛 |  以车型，地域等子社区组成 |
-| cgplanets.com    |  CG 领域的垂直论坛 |  以 C4D, Blender, Maya 等子社区组成 |
-| designber.com    |   设计领域的垂直论坛 |  待定, 偏向建筑和工业设计 |
+| top12s.com    |  足球领域的垂直社区 | 以俱乐部, 国家队等子社区组成 |
+| motojie.com (摩界)     |  摩托/摩旅领域的垂直社区 |  以摩托旅行，地域，车型等子社区组成 |
+| cgplanets.com    |  CG 领域的垂直社区 |  以 C4D, Blender, Maya 等子社区组成 |
+| designber.com    |   设计领域的垂直社区 |  待定, 偏向建筑和工业设计 |
 
 和你第一眼看上去的感觉一样，这其中的工作量是巨大的(不仅仅单指技术层面), 什么时候能完成我无法给出具体 schdule, 但我可以向你保证的是, 这些"车型"都会被高水准的制造出来，不会半途而废。
 
-因此，如果你恰好也对这些领域感兴趣(或者任何你觉得有意思的垂直领域或有意义的非盈利组织), 不管你身处何方, 不论你擅长技术、文案、设计、推广、商务法律等或者其他方面，欢迎与我联系，能和志同道合的人一起搞事情是人生最大的乐趣之一。
+因此，如果你恰好也对这些领域感兴趣(或者任何你觉得有意思的垂直领域或有意义的非盈利组织), 不管你身处何方, 不论你擅长技术、文案、设计、推广、商务法律等或者其他方面，欢迎与我联系(或留下您的联系方式)，能和志同道合的人一起搞事情是人生最大的乐趣之一。
 
 最后作为福利，有请我团队的首席美女鼓励师兼中华田园界第一颜值 — 大美女“梅茜” 出场镇帖: 
 
