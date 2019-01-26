@@ -82,7 +82,7 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 
 | 框架/库        | DevOps   |
 | ------------- |-------------|
-| [Apollo-engine](https://engine.apollographql.com/)     | GraphQL网关, 监测，缓存等 |
+| [Apollo-engine](https://engine.apollographql.com)     | GraphQL网关, 监测，缓存等 |
 | [ExUnit](https://hexdocs.pm/ex_unit/ExUnit.html)        |  单元测试 / GraphQL 端对端测试 |
 | [Credo](https://github.com/rrrene/credo)        |  语法规范  |
 | [Dialyxir](https://github.com/jeremyjh/dialyxir)        |  静态代码检测 |
