@@ -10,6 +10,12 @@ Github源码： [前端](https://github.com/coderplanets/coderplanets_web)， [�
 
 ![image](https://user-images.githubusercontent.com/6184465/51784915-2ff0ed00-218b-11e9-8bfd-2c11a5966603.png)
 
+![demo](https://user-images.githubusercontent.com/6184465/51785962-c11a9080-2198-11e9-89ef-f2d5d874c490.gif)
+
+
+![demo2](https://user-images.githubusercontent.com/6184465/51785972-d55e8d80-2198-11e9-8b63-74b3736919bb.gif)
+
+
 > 如标题所示，网站目前还是雏形且处于内侧阶段，因此各种小问题难以避免，若您不幸踩雷恳请[提交issue](https://github.com/coderplanets/coderplanets_web/issues/new), 我会第一时间修复。
 
 ## coderplanets 是什么?
