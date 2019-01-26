@@ -6,7 +6,9 @@
 
 Github源码： [前端](https://github.com/coderplanets/coderplanets_web)， [后端](https://github.com/coderplanets/coderplanets_server)， [管理端](https://github.com/coderplanets/coderplanets_admin)
 
-![image](https://user-images.githubusercontent.com/6184465/51783342-1f347d00-2173-11e9-8ef5-ee6b93f33bdd.png)
+![image](https://user-images.githubusercontent.com/6184465/51784903-0afc7a00-218b-11e9-8ddb-08cf4df106f9.png)
+
+![image](https://user-images.githubusercontent.com/6184465/51784915-2ff0ed00-218b-11e9-8bfd-2c11a5966603.png)
 
 > 如标题所示，网站目前还是雏形且处于内侧阶段，因此各种小问题难以避免，若您不幸踩雷恳请[提交issue](https://github.com/coderplanets/coderplanets_web/issues/new), 我会第一时间修复。
 
