@@ -91,7 +91,9 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 | Docker | 容器支持(部署在阿里云) |
 
 
-这里限于篇幅不再展开，我会在知乎的专栏上分享 CPS 在技术、产品、设计上的各种点滴，欢迎关注。
+这里限于篇幅不再展开，更详细的文档请移步 github ([前端文档](https://github.com/coderplanets/coderplanets_web/tree/dev/docs) 以及 [后端文档](https://github.com/coderplanets/coderplanets_server/tree/dev/docs))
+
+另外，我会逐步在知乎的专栏上持续分享有关 CPS 在技术、产品、设计上的各种点滴，欢迎关注。
 
 ## 一些花絮/彩蛋
 
