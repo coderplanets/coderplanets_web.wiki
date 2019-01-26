@@ -115,7 +115,7 @@ coderplanets.com 是一个主要面向 IT 从业者的聚合社区, 灵感来源
 ![image](https://user-images.githubusercontent.com/6184465/51666005-02276f00-1ff8-11e9-92b5-4626cf6f1463.png)
 
 
-CPS 从 0 到 1 的这段时间一直处于图示的 "one man army" 的状态，这段经历孤独而美妙，付出和收获同样巨大。因此，您的每一次  issue / pr / star / fork / 推广 / 捐助 / 赞助 等等都会被我视作莫大的鼓励，在此先谢过 🌭 。
+CPS 从 0 到 1 的这一年来一直处于 "one man army" 的状态，这段经历孤独而美妙，付出和收获同样巨大。因此，您的每一次  `issue` / `pr` / `star` / `fork` / `推广` / `捐助` / `赞助` 等等都会被我视作莫大的鼓励和支持，在此先谢过 🌭 。
 
 
 更进一步的，这个项目从一开始在代码层面并不是只针对 CPS 本身，她致力于成为垂直社区界的 “WordPress”, 所依赖的底层通用的架构叫做 [Mastani-Stack](https://github.com/mastani-stack), 她和 CPS 的关系类似于汽车平台和车型的关系，CPS 是 Mastani 平台的第一款“车型”。在 2019 年还计划有以下"车型" (域名都已注册，并非一时兴起)：
