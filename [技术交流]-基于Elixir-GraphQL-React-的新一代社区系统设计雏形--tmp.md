@@ -3,9 +3,12 @@
 在开始各种流水账之前，先附上我一年来细心打磨的项目：coderplanets (为省电以下简称 CPS)
 
 网站地址: https://coderplanets.com
+
 Github源码： [前端](https://github.com/coderplanets/coderplanets_web)， [后端](https://github.com/coderplanets/coderplanets_server)， [管理端](https://github.com/coderplanets/coderplanets_admin)
 
-... 此处应有图
+![image](https://user-images.githubusercontent.com/6184465/51783342-1f347d00-2173-11e9-8ef5-ee6b93f33bdd.png)
+
+> 如标题所示，网站目前还是雏形且处于内侧阶段，因此各种小问题难以避免，若您不幸踩雷恳请[提交issue](https://github.com/coderplanets/coderplanets_web/issues/new), 我会第一时间修复。
 
 ## coderplanets 是什么?
 
@@ -135,5 +138,6 @@ CPS 从 0 到 1 的这一年来一直处于 "one man army" 的状态，这段经
 
 最后作为福利，有请我团队的首席美女鼓励师兼中华田园界第一颜值 — 大美女“梅茜” 出场镇帖: 
 
+![image](https://user-images.githubusercontent.com/6184465/51782415-c9f06f80-2162-11e9-9ab1-eed3692b8b12.png)
 
 预祝各位新年快乐, 2019一起加油 !
